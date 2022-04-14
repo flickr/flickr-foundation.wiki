@@ -10,10 +10,10 @@ Enjoy! And please, let us know what you think of it all. The Foundation's missio
 
 ## Flickr Foundation
 
-* [Contributions policy](Flickr-Foundation-Contributions-Policy)
-* [Donor Screening policy](https://github.com/flickr/flickr-foundation/wiki/Guidelines:-Screening-Donors)
+* [Contributions](Flickr-Foundation-Contributions-Policy)
+* [Donor Screening](https://github.com/flickr/flickr-foundation/wiki/Guidelines:-Screening-Donors)
 
 ## Flickr Commons
 
-* Collection development policy
-* Re-evaluation policy
+* Collection Development
+* Re-evaluation
