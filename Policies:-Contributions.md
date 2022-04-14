@@ -1,7 +1,5 @@
 # Flickr Foundation Contributions Policy
 
-_Please note: This Flickr Foundation Contributions Policy is a remix of the [Creative Commons Contributions Policy](https://creativecommons.org/donate/creative-commons-contributions-policy/), which is licensed under the [Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. It is therefore also available to share or adapt through the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license._
-
 The Flickr Foundation (“FF”) is a US-based, multi-stakeholder nonprofit organization. FF accepts general operating support as well as program-specific funding for specific projects and initiatives. FF’s contributions policy is intended to encourage funding of FF while make clear that we will uphold the following principles and manifest them in all cash and in-kind funding agreements:
 
 ## Funding Principles
@@ -15,3 +13,7 @@ The Flickr Foundation (“FF”) is a US-based, multi-stakeholder nonprofit orga
 FF agreements, contracts, trusts, and other legal agreements will be reviewed, negotiated for compliance as needed, and approved by FF’s Executive Director, Board of Directors, and legal counsel. Any contribution agreements that do not meet the principles of FF’s Contributions Policy will not be accepted.
 
 In addition to our Contributions Policy, the Flickr Foundation adheres to a comprehensive Donor Screening Policy.
+
+***
+
+_Please note: This Flickr Foundation Contributions Policy is a remix of the [Creative Commons Contributions Policy](https://creativecommons.org/donate/creative-commons-contributions-policy/), which is licensed under the [Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. It is therefore also available to share or adapt through the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license._
