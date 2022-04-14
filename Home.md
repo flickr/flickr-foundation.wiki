@@ -10,7 +10,7 @@ Enjoy! And please, let us know what you think of it all. The Foundation's missio
 
 ## Flickr Foundation
 
-* [Contributions](Flickr-Foundation-Contributions-Policy)
+* [Contributions](https://github.com/flickr/flickr-foundation/wiki/Policies:-Contributions)
 * [Donor Screening](https://github.com/flickr/flickr-foundation/wiki/Guidelines:-Screening-Donors)
 
 ## Flickr Commons
