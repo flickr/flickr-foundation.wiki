@@ -11,7 +11,7 @@ Enjoy! And please, let us know what you think of it all. The Foundation's missio
 ## Flickr Foundation
 
 * [Contributions Policy](Flickr-Foundation-Contributions-Policy)
-* [Donor Screening Policy](Guidelines:-Screening-Donors)
+* [Donor Screening Policy](https://github.com/flickr/flickr-foundation/wiki/Guidelines:-Screening-Donors)
 
 ## Flickr Commons
 
