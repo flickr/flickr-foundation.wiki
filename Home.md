@@ -1,4 +1,4 @@
-Hello, and welcome to the Flickr Foundation's wiki! We're planning to make this the home for documentation the Foundation and its programs will require. 
+Hello, and welcome to the Flickr Foundation's wiki! We're planning to make this the home for documentation required to operate the Foundation and its programs. 
 
 The Foundation also has a website, built from the code hosted here in Github Pages, and a blog, which we run on Wordpress. If you'd like to stay in touch with what the Flickr Foundation is up to, you're welcome to subscribe to our MailChimp (low traffic) mailing list, or follow us on Twitter.
 
