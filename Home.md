@@ -10,7 +10,8 @@ Enjoy! And please, let us know what you think of it all. The Foundation's missio
 
 ## Flickr Foundation
 
-* Donor Policy 
+* Contributions Policy
+* Donor Screening Policy
 
 ## Flickr Commons
 
