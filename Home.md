@@ -10,10 +10,10 @@ Enjoy! And please, let us know what you think of it all. The Foundation's missio
 
 ## Flickr Foundation
 
-* [Contributions](https://github.com/flickr/flickr-foundation/wiki/Policies:-Contributions)
-* [Donor Screening](https://github.com/flickr/flickr-foundation/wiki/Guidelines:-Screening-Donors)
+* [Contributions](https://github.com/flickr/flickr-foundation/wiki/Policies:-Contributions) - our funding principles for potential supporters
+* [Donor Screening](https://github.com/flickr/flickr-foundation/wiki/Guidelines:-Screening-Donors) - to ensure our donors and partners are simpatico
 
 ## Flickr Commons
 
-* Collection Development _in progress_
-* Re-evaluation _in progress_
+* Collection Development - what Flickr Commons is intended to be, and do for its institutional members - _in progress_
+* Re-evaluation - when and how the collection is assessed periodically for overall vitality and great content - _in progress_
