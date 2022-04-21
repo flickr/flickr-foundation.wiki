@@ -15,5 +15,5 @@ Enjoy! And please, let us know what you think of it all. The Foundation's missio
 
 ## Flickr Commons
 
-* Collection Development - what Flickr Commons is intended to be, and do for its institutional members - _in progress_
+* [Collection Development](https://docs.google.com/document/d/1I-AW4ylFwWCq7h9vKJmpH8fx7220Zz27hi9q9bWImJ8/edit?usp=sharing) (Apr/May 2022: currently a Google doc, link is anyone can comment) - what Flickr Commons is intended to be, and do for its institutional members - _in progress_
 * Re-evaluation - how and when the collection is assessed for overall vitality and great content - _in progress_
