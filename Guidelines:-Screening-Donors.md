@@ -112,4 +112,4 @@ In addition to the numerous checks and balances that have been built into the sc
 
 ***
 
-_Please note: This Flickr Foundation Contributions Policy is a remix of the [Creative Commons Guidelines for Screening Donors](https://creativecommons.org/donate/creative-commons-guidelines-for-screening-donors/), which is licensed under the [Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. It is therefore also available to share or adapt through the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license._
+_Please note: This Flickr Foundation Contributions Policy is a remix of the [Creative Commons Guidelines for Screening Donors](https://creativecommons.org/donate/creative-commons-guidelines-for-screening-donors/), which is licensed under the [Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. It is also available to share or adapt through the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license._
