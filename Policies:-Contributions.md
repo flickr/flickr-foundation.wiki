@@ -16,4 +16,4 @@ In addition to our Contributions Policy, the Flickr Foundation adheres to a comp
 
 ***
 
-_Please note: This Flickr Foundation Contributions Policy is a remix of the [Creative Commons Contributions Policy](https://creativecommons.org/donate/creative-commons-contributions-policy/), which is licensed under the [Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. It is therefore also available to share or adapt through the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license._
+_Please note: This Flickr Foundation Contributions Policy is a remix of the [Creative Commons Contributions Policy](https://creativecommons.org/donate/creative-commons-contributions-policy/), which is licensed under the [Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license. It is also available to share or adapt through the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license._
